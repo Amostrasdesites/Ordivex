@@ -175,6 +175,7 @@ body {
 
 .gallery {
   background: var(--tint);
+  color: var(--ink);
   border-block: 1px solid var(--line);
 }
 .gallery-heading h2 {
