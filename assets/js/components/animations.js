@@ -13,7 +13,7 @@ export function initAnimations() {
       { threshold: 0.12 },
     );
     for (const section of document.querySelectorAll(
-      '.hero-copy, .hero-art, .gallery-heading, .case, .price-card, .maintenance-card',
+      '.gallery-heading, .case, .price-card, .maintenance-card',
     )) {
       revealObserver.observe(section);
     }
