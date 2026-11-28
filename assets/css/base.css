@@ -557,27 +557,7 @@ p {
   min-height: 3.1em;
   margin: 6px 0 15px;
 }
-.price {
-  font-size: clamp(26px, 3.5vw, 45px);
-  font-weight: 700;
-  letter-spacing: -0.07em;
-  line-height: 1.1;
-  white-space: nowrap;
-}
-.price small {
-  font-size: 0.47em;
-  letter-spacing: 0;
-}
-.price-caption {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 6px 0 10px;
-}
-.monthly {
-  font-weight: 700;
-  color: var(--deep);
-  font-size: 15px;
-}
+
 .checklist {
   list-style: none;
   padding: 0;
@@ -596,19 +576,7 @@ p {
   color: var(--deep);
   font-weight: 700;
 }
-.yearly {
-  display: flex;
-  justify-content: space-between;
-  gap: 5px;
-  border-top: 1px solid var(--line);
-  padding: 10px 0;
-  margin-top: auto;
-  color: var(--muted);
-  font-size: 13px;
-}
-.yearly strong {
-  color: var(--ink);
-}
+
 .plan-choice {
   border-color: var(--line);
 }
@@ -875,9 +843,7 @@ dialog::backdrop {
   .plan-description {
     min-height: 0;
   }
-  .price {
-    font-size: 38px;
-  }
+
   .service-strip .wrap {
     display: grid;
     grid-template-columns: 1fr 1fr;

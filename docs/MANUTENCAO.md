@@ -8,9 +8,9 @@ As páginas legais permanecem em `privacidade.html`, `termos.html` e `atendiment
 
 ## Planos e preços
 
-Edite `assets/js/data/plans.js`. Cada plano possui nome, descrição, preço de criação (`priceCents`), mensalidade (`monthlyCents`), destaques e itens de manutenção.
+Edite `assets/js/data/plans.js`. Cada plano possui nome, descrição, mensalidade (`monthlyCents`), destaques e itens de manutenção.
 
-Os valores são números inteiros em centavos. Por exemplo, `44990` representa R$ 449,90. O total do primeiro ano é calculado como criação mais doze mensalidades. A tabela das condições de contratação usa os mesmos dados.
+As mensalidades são números inteiros em centavos. Por exemplo, `8990` representa R$ 89,90 por mês. A tabela das condições usa os mesmos dados. Os valores de criação são tratados na proposta comercial.
 
 A lista `comparison` define as linhas da tabela comparativa. Mantenha a ordem das colunas correspondente à ordem dos planos.
 
