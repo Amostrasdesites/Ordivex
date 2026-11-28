@@ -1,8 +1,8 @@
-/** Planos e valores em centavos. O total anual é calculado automaticamente. */
+/** Planos e mensalidades em centavos. */
 export const plans = [
   {
     name: 'Básico',
-    description: 'Para colocar seu negócio online com uma landing page.',
+    description: 'Uma landing page para apresentar sua oferta e receber contatos.',
     highlights: [
       '1 página responsiva',
       'WhatsApp e redes sociais',
@@ -10,12 +10,11 @@ export const plans = [
       'Publicação e configuração de domínio',
     ],
     maintenance: ['3 alterações simples', 'Suporte por WhatsApp', 'Relatório simples de visitas'],
-    priceCents: 44990,
     monthlyCents: 8990,
   },
   {
     name: 'Profissional',
-    description: 'Para apresentar mais serviços e ser encontrado no Google.',
+    description: 'Um site institucional para apresentar a empresa e organizar seus serviços.',
     highlights: [
       'Até 5 páginas responsivas',
       'SEO básico e Google Meu Negócio',
@@ -27,12 +26,11 @@ export const plans = [
       'Suporte por WhatsApp',
       'Backup e relatório simples de visitas',
     ],
-    priceCents: 116990,
     monthlyCents: 14990,
   },
   {
     name: 'Premium',
-    description: 'Para vender com uma experiência sob medida.',
+    description: 'Um site personalizado para projetos com mais páginas, conteúdo ou integrações.',
     highlights: [
       'Até 10 páginas ou blog',
       'Layout e animações personalizados',
@@ -45,7 +43,6 @@ export const plans = [
       'Backup e monitoramento do site',
       'Relatório mensal detalhado de visitas',
     ],
-    priceCents: 219990,
     monthlyCents: 28990,
   },
 ];
