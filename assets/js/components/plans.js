@@ -1,7 +1,6 @@
 import { plans, comparison } from '../data/plans.js';
-import { money, amount, escapeHtml } from '../shared/format.js';
+import { money, escapeHtml } from '../shared/format.js';
 
-const yearly = (plan) => plan.priceCents + 12 * plan.monthlyCents;
 const list = (items) =>
   `<ul class="checklist">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;
 
@@ -16,12 +15,8 @@ export function renderPlans() {
     <article class="price-card ${index === 1 ? 'featured' : ''}">
       <h3>${escapeHtml(plan.name)}</h3>
       <p class="plan-description">${escapeHtml(plan.description)}</p>
-      <p class="price"><small>R$</small> ${amount(plan.priceCents)}</p>
-      <p class="price-caption">Pagamento único pelo site</p>
-      <p class="monthly">+ ${money(plan.monthlyCents)} / mês</p>
       ${list(plan.highlights)}
-      <p class="yearly">1º ano <strong>${money(yearly(plan))}</strong></p>
-      <a class="button plan-choice" href="#orcamento" data-plan="${escapeHtml(plan.name)}">Escolher ${escapeHtml(plan.name)}</a>
+      <a class="button plan-choice" href="#orcamento" data-plan="${escapeHtml(plan.name)}" aria-label="Consultar valores do plano ${escapeHtml(plan.name)}">Consultar valores</a>
     </article>
   `,
     )
@@ -56,7 +51,7 @@ export function renderLegalPrices() {
   body.innerHTML = plans
     .map(
       (plan) => `
-    <tr><th>${escapeHtml(plan.name)}</th><td>${money(plan.priceCents)}</td><td>${money(plan.monthlyCents)}</td><td>${money(yearly(plan))}</td></tr>
+    <tr><th scope="row">${escapeHtml(plan.name)}</th><td><a href="index.html#orcamento">Consultar valores</a></td><td>${money(plan.monthlyCents)}</td></tr>
   `,
     )
     .join('');
