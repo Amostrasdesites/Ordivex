@@ -1,12 +1,15 @@
 /* Cores e fontes da VEXORA. Edite este arquivo para ajustar a identidade visual. */
 :root {
-  --paper: #07111f;
-  --ink: #ecf2fa;
-  --muted: #aab9cd;
-  --accent: #81b5f8;
-  --deep: #a8cbfa;
-  --line: #24374e;
+  --paper: #f5f8fc;
+  --surface: #ffffff;
+  --tint: #eaf0f7;
+  --navy: #152940;
+  --ink: #172b42;
+  --muted: #465b73;
+  --accent: #285790;
+  --deep: #214672;
+  --line: #ccd8e5;
   --mono: 'Space Mono', monospace;
   --font: 'Space Grotesk', Arial, sans-serif;
-  color-scheme: dark;
+  color-scheme: light;
 }
