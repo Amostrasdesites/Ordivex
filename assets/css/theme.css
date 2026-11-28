@@ -1,17 +1,18 @@
 /* Identidade visual, acabamentos e componentes da marca. */
 body {
-  background: radial-gradient(ellipse at 80% 8%, #14315855, transparent 35%), #07111f;
+  background: var(--paper);
 }
 ::selection {
   background: #b9d9ff;
   color: #07111f;
 }
 :focus-visible {
-  outline-color: #b7d8ff;
+  outline-color: var(--accent);
 }
 .top {
-  background: #07111feb;
-  border-color: #2a3c5380;
+  background: var(--navy);
+  color: #f4f8ff;
+  border-color: #30516f;
 }
 .brand {
   gap: 10px;
@@ -57,7 +58,7 @@ body {
 .hero h1 {
   font-size: clamp(2.55rem, 5.4vw, 4.75rem);
   line-height: 1.02;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.05em;
 }
 .eyebrow {
   font-size: 12px;
@@ -71,7 +72,7 @@ body {
   font-size: 1rem;
   margin-top: 1.65rem;
   padding-left: 0.875rem;
-  border-left: 2px solid #55789e;
+  border-left: 2px solid #6a89ad;
 }
 
 .button {
@@ -85,16 +86,14 @@ body {
 }
 .button-primary,
 .button-dark {
-  background: #dceaff;
-  color: #0a1729;
-  border: 1px solid #e9f2ff;
+  background: var(--deep);
+  color: #fff;
+  border-color: var(--deep);
 }
 .button-primary:hover,
 .button-dark:hover {
-  background: #fff;
-  color: #07111f;
-  box-shadow: 0 0 28px #84b7ff35;
-  transform: translateY(-2px);
+  background: var(--navy);
+  color: #fff;
 }
 .text-link {
   font-size: 14px;
@@ -104,10 +103,10 @@ body {
   min-width: 0;
   padding: 0.65rem;
   overflow: hidden;
-  border: 1px solid #3a5069;
+  border: 1px solid var(--line);
   border-radius: 14px;
-  background: #101e30;
-  box-shadow: 0 22px 54px #02071070;
+  background: var(--surface);
+  box-shadow: 0 14px 35px #243d581c;
 }
 
 .hero-preview:hover {
@@ -175,17 +174,17 @@ body {
 }
 
 .gallery {
-  background: linear-gradient(180deg, #0b1729, #091322);
+  background: var(--tint);
   border-block: 1px solid var(--line);
 }
 .gallery-heading h2 {
   font-weight: 500;
 }
 .gallery-heading .eyebrow {
-  color: #abcdf7;
+  color: var(--accent);
 }
 .gallery-heading > p {
-  color: #afbdd0;
+  color: var(--muted);
 }
 .project-pickers {
   gap: 12px;
@@ -193,13 +192,14 @@ body {
 }
 .project-pickers button {
   padding: 17px 19px;
-  background: #0e2036;
-  border: 1px solid #2b405c;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: 5px;
 }
 .project-pickers span {
   font-size: 13px;
-  color: #b4c4d9;
+  color: var(--muted);
 }
 .project-pickers strong {
   font-size: 22px;
@@ -207,14 +207,14 @@ body {
 }
 .project-pickers button[aria-pressed='true'],
 .project-pickers button:hover {
-  background: linear-gradient(120deg, #1e3a5d, #142b47);
-  border-color: #92b3db;
-  box-shadow: inset 0 2px #c0d7f1;
+  background: #dce9f7;
+  border-color: #7091b5;
+  box-shadow: inset 0 2px var(--accent);
 }
 .case {
-  border: 1px solid #6f8aaa55;
-  border-radius: 5px;
-  box-shadow: 0 24px 80px #0004;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px #243d5817;
 }
 .case-cover-copy > p:first-child {
   font-size: 12px;
@@ -232,7 +232,8 @@ body {
   color: var(--case-surface);
 }
 .pricing {
-  background: radial-gradient(ellipse at 50% 0, #1c365450, transparent 60%), #07111f;
+  background: var(--tint);
+  border-color: var(--line);
 }
 .section h2,
 .quote h2 {
@@ -241,28 +242,27 @@ body {
 }
 .price-card,
 .maintenance-card {
-  background: linear-gradient(155deg, #11243b, #0b182b);
-  border-color: #30455f;
-  border-radius: 6px;
+  background: var(--surface);
+  border-color: var(--line);
+  border-radius: 8px;
 }
 .price-card.featured {
-  border: 1px solid #b6cde9;
-  box-shadow: 0 0 45px #5b94df14;
+  border: 2px solid #688bb1;
 }
 .price-card.featured .plan-choice {
-  background: linear-gradient(120deg, #edf5ff, #9db1ca);
-  color: #0b1729;
-  border-color: #dceaff;
+  background: var(--deep);
+  color: #fff;
+  border-color: var(--deep);
 }
 .price-card.featured .plan-choice:hover {
-  background: white;
+  background: var(--navy);
 }
 .price-card .plan-choice {
-  border-color: #607797;
+  border-color: #8099b4;
 }
 .price-card:not(.featured) .plan-choice:hover {
-  background: #1e3b5c;
-  color: #fff;
+  background: #e5eef8;
+  color: var(--deep);
 }
 
 .plan-description {
@@ -274,11 +274,11 @@ body {
 }
 
 .comparison {
-  background: #0c1b2f;
-  border-color: #30445f;
+  background: var(--surface);
+  border-color: var(--line);
 }
 thead {
-  background: #182f4b;
+  background: #e0e9f4;
 }
 table {
   font-size: 14px;
@@ -287,51 +287,36 @@ table {
   font-size: 15px;
 }
 .quote {
-  position: relative;
-  overflow: hidden;
-  background: radial-gradient(ellipse at 12% 20%, #21476b8f, transparent 60%), #0b1c31;
-  border-block: 1px solid #506d904d;
-}
-.quote::after {
-  content: '';
-  position: absolute;
-  right: -170px;
-  top: -170px;
-  width: 500px;
-  height: 500px;
-  border: 1px solid #8caece20;
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 40px #8caece0b,
-    0 0 0 80px #8caece07;
-  pointer-events: none;
+  background: var(--tint);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
 }
 .quote .eyebrow {
-  color: #c4d8f2;
+  color: var(--accent);
 }
 .quote p:not(.eyebrow) {
-  color: #b6c7dc;
+  color: var(--muted);
 }
 .quote input,
 .quote select,
 .quote textarea,
 dialog textarea {
-  background: #081628;
-  color: #edf4fd;
-  border-color: #46617f;
+  background: var(--surface);
+  color: var(--ink);
+  border-color: #8099b4;
   border-radius: 5px;
 }
 .quote input:focus,
 .quote select:focus,
 .quote textarea:focus {
-  border-color: #c0dcff;
+  border-color: var(--accent);
 }
 .quote select {
   appearance: none;
   padding-right: 35px;
   background-image:
-    linear-gradient(45deg, transparent 50%, #b8c9dd 50%),
-    linear-gradient(135deg, #b8c9dd 50%, transparent 50%);
+    linear-gradient(45deg, transparent 50%, #465b73 50%),
+    linear-gradient(135deg, #465b73 50%, transparent 50%);
   background-position:
     calc(100% - 17px) 50%,
     calc(100% - 12px) 50%;
@@ -342,38 +327,40 @@ dialog textarea {
   font-size: 14px;
 }
 .button-light {
-  background: linear-gradient(120deg, #eef4fc, #aabdd3);
-  color: #0a192c;
+  background: var(--deep);
+  color: #fff;
 }
 .button-light:hover {
-  background: #fff;
-  color: #0a192c;
+  background: var(--navy);
+  color: #fff;
 }
 .footer {
-  background: #060e1a;
+  background: var(--navy);
+  color: #f4f8ff;
 }
 .footer p {
+  color: #c7d6e8;
   font-size: 14px;
 }
 dialog {
-  background: #0c1c30;
-  color: #ecf2fb;
-  border-color: #587491;
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
 }
 .icon-button {
-  background: #10263f;
-  color: #edf4ff;
-  border-color: #47617d;
+  background: var(--surface);
+  color: var(--deep);
+  border-color: #8099b4;
 }
 .device-options {
-  background: #071424;
+  background: var(--tint);
 }
 .device-options [aria-pressed='true'] {
-  background: #c5d6ea;
-  color: #11243b;
+  background: var(--surface);
+  color: var(--deep);
 }
 .demo-view {
-  background: #07111f;
+  background: var(--tint);
 }
 .demo-view[data-viewport='phone'] iframe {
   border-color: #8ca1bb;
@@ -506,8 +493,8 @@ dialog {
 
 .service-grid article {
   padding: clamp(1.2rem, 3vw, 2rem);
-  background: linear-gradient(150deg, #11243b, #0b182b);
-  border: 1px solid #30455f;
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: 8px;
 }
 
@@ -532,7 +519,7 @@ dialog {
 
 .process-grid li {
   padding: 0.8rem 0 0 0.25rem;
-  border-top: 1px solid #30455f;
+  border-top: 1px solid var(--line);
 }
 
 .process-grid li::marker {
@@ -577,4 +564,31 @@ dialog {
   .nav .brand > span.vexora-logo-frame {
     width: clamp(7rem, 39vw, 9.375rem);
   }
+}
+
+.top .nav-cta {
+  background: #e5effa;
+  color: var(--navy);
+  border-color: #e5effa;
+}
+
+.top .nav-cta:hover {
+  background: #fff;
+}
+
+.top .nav nav a:hover,
+.footer .text-link:hover {
+  color: #c4ddfc;
+}
+
+.top :focus-visible,
+.footer :focus-visible {
+  outline-color: #c4ddfc;
+}
+
+.quote form {
+  padding: clamp(1.1rem, 3vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
 }
