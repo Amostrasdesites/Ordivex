@@ -56,7 +56,7 @@ body {
   min-height: 650px;
 }
 .hero h1 {
-  font-size: clamp(50px, 5.8vw, 80px);
+  font-size: clamp(2.55rem, 5.4vw, 4.75rem);
   line-height: 1.02;
   letter-spacing: -0.065em;
 }
@@ -247,9 +247,7 @@ body {
   background: #1e3b5c;
   color: #fff;
 }
-.price {
-  letter-spacing: -0.06em;
-}
+
 .plan-description {
   font-size: 16px;
   min-height: 4.6em;
@@ -257,13 +255,7 @@ body {
 .checklist {
   font-size: 15px;
 }
-.price-caption,
-.yearly {
-  font-size: 13px;
-}
-.monthly {
-  font-size: 16px;
-}
+
 .comparison {
   background: #0c1b2f;
   border-color: #30445f;
@@ -387,9 +379,6 @@ dialog {
     min-height: 0;
     padding-block: 55px 65px;
   }
-  .hero h1 {
-    font-size: clamp(45px, 6.2vw, 68px);
-  }
 }
 @media (max-width: 700px) {
   .brand .vexora-wordmark {
@@ -411,7 +400,7 @@ dialog {
     gap: 32px;
   }
   .hero h1 {
-    font-size: clamp(47px, 11.5vw, 72px);
+    font-size: clamp(2.25rem, 8vw, 3.8rem);
   }
   .project-pickers {
     gap: 5px;
@@ -484,4 +473,94 @@ dialog {
 /* Espaçamento do contato na seção de orçamento. */
 .quote-contact {
   margin-top: 20px;
+}
+
+/* Serviços, processo e consulta comercial. */
+#servicos {
+  border-top: 1px solid var(--line);
+}
+
+.service-grid,
+.process-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.service-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.service-grid article {
+  padding: clamp(1.2rem, 3vw, 2rem);
+  background: linear-gradient(150deg, #11243b, #0b182b);
+  border: 1px solid #30455f;
+  border-radius: 8px;
+}
+
+.service-grid h3,
+.process-grid h3 {
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.service-grid p,
+.process-grid p {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+}
+
+.process-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding-left: 1.45rem;
+  gap: 1.5rem 2.25rem;
+}
+
+.process-grid li {
+  padding: 0.8rem 0 0 0.25rem;
+  border-top: 1px solid #30455f;
+}
+
+.process-grid li::marker {
+  color: var(--deep);
+  font-weight: 700;
+}
+
+.price-card .plan-choice {
+  margin-top: auto;
+}
+
+@media (max-width: 950px) {
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav nav {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+  }
+
+  .nav nav a,
+  .nav-cta {
+    white-space: nowrap;
+  }
+
+  .nav .brand > span.vexora-logo-frame {
+    width: clamp(7rem, 39vw, 9.375rem);
+  }
 }
