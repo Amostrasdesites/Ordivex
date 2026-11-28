@@ -17,7 +17,7 @@ Use um servidor local para testar os módulos JavaScript. Abrir o HTML com duplo
 | ------------------------------------------- | ----------------------------------- |
 | Textos e estrutura da página principal      | `index.html`                        |
 | WhatsApp e número exibido                   | `assets/js/config/site.js`          |
-| Planos, preços, mensalidades e recursos     | `assets/js/data/plans.js`           |
+| Planos, mensalidades e recursos             | `assets/js/data/plans.js`           |
 | Projetos, cenas e textos do portfólio       | `assets/js/data/projects.js`        |
 | Produtos das demos atuais                   | `assets/js/data/products.js`        |
 | Catálogos das demos antigas                 | `assets/js/data/legacy-products.js` |
@@ -32,7 +32,7 @@ Use um servidor local para testar os módulos JavaScript. Abrir o HTML com duplo
 | Condições de contratação                    | `termos.html`                       |
 | Atendimento e identificação                 | `atendimento.html`                  |
 
-Os preços da página principal e da tabela das condições são montados a partir do mesmo arquivo de dados. Os totais anuais são calculados automaticamente.
+A página inicial e a tabela de condições usam o mesmo cadastro de mensalidades. Os valores de criação são informados na proposta.
 
 ## Organização
 
