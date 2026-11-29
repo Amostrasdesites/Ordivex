@@ -33,7 +33,7 @@ quote.addEventListener('submit', (event) => {
   event.preventDefault();
   const data = new FormData(quote);
   message.value = [
-    'Olá, VEXORA! Gostaria de pedir um orçamento.',
+    'Olá, ORDIVEX! Gostaria de pedir um orçamento.',
     `Meu nome é ${data.get('nome').trim()}.`,
     `Serviço: ${data.get('tipo')}`,
     `Plano: ${data.get('plano')}`,
