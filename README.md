@@ -1,4 +1,4 @@
-# VEXORA
+# ORDIVEX
 
 Código completo e organizado do site em HTML, CSS e JavaScript. O site funciona sem etapa de build e sem dependências de execução. Os scripts usam módulos nativos do navegador.
 
@@ -21,7 +21,7 @@ Use um servidor local para testar os módulos JavaScript. Abrir o HTML com duplo
 | Projetos, cenas e textos do portfólio       | `assets/js/data/projects.js`        |
 | Produtos das demos atuais                   | `assets/js/data/products.js`        |
 | Catálogos das demos antigas                 | `assets/js/data/legacy-products.js` |
-| Cores e fontes da VEXORA                    | `assets/css/tokens.css`             |
+| Cores e fontes da ORDIVEX                    | `assets/css/tokens.css`             |
 | Estrutura e componentes da página principal | `assets/css/base.css`               |
 | Aparência do portfólio e da prévia          | `assets/css/showcase.css`           |
 | Acabamentos da identidade visual            | `assets/css/theme.css`              |
@@ -66,4 +66,4 @@ A identificação civil ou empresarial, o cadastro aplicável, o endereço e o e
 
 ## Domínios dos clientes
 
-A VEXORA cuida da pesquisa, do registro e da configuração de domínios .br pelo Registro.br. A escolha considera disponibilidade, compatibilidade com a marca, facilidade de uso e orçamento, com aprovação do cliente. O domínio fica no CPF ou CNPJ do cliente, com acesso sob seu controle. Registro e renovação são pagos pelo cliente, conforme a proposta. O registro de marca no INPI é um procedimento distinto.
+A ORDIVEX cuida da pesquisa, do registro e da configuração de domínios .br pelo Registro.br. A escolha considera disponibilidade, compatibilidade com a marca, facilidade de uso e orçamento, com aprovação do cliente. O domínio fica no CPF ou CNPJ do cliente, com acesso sob seu controle. Registro e renovação são pagos pelo cliente, conforme a proposta. O registro de marca no INPI é um procedimento distinto.
